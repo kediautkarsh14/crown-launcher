@@ -3,7 +3,7 @@
 
 
 
-<a href="https://github.com/Skkyfall95/CrownLauncher/releases"><img alt="Download Crown Launcher" src="https://img.shields.io/badge/DOWNLOAD-CROWN%20LAUNCHER-00D8F0?style=for-the-badge&logo=github&logoColor=white&labelColor=111827"></a>
+<a href="https://github.com/kediautkarsh14/crown-launcher/releases"><img alt="Download Crown Launcher" src="https://img.shields.io/badge/DOWNLOAD-CROWN%20LAUNCHER-00D8F0?style=for-the-badge&logo=github&logoColor=white&labelColor=111827"></a>
 
 Features · Getting started · Login options · Our team · Support
 </div>
